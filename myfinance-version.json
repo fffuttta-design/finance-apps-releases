@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.3",
-    "buildNumber":  "2000003",
-    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.3/myfinance-v2.0.3.apk",
-    "releaseNotes":  "見た目を前の版（Flutter 版）に寄せた・事業と個人の切り替えで読み直さない・取引の詳細にタクシーの乗車区間を出す",
-    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.3/myfinance-v2.0.3.apk"
+  "version": "2.0.4",
+  "buildNumber": "2000004",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.4/myfinance-v2.0.4.apk",
+  "releaseNotes": "設定に前の版の項目を戻した（AI使用量・控え・表示・マスタの直し）・口座とカードのロゴ・締め済みの印・買った理由の記録・画面の細かな直し",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.4/myfinance-v2.0.4.apk"
 }
