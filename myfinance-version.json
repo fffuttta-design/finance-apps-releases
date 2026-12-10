@@ -1,7 +1,7 @@
 {
-  "version": "2.0.4",
-  "buildNumber": "2000004",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.4/myfinance-v2.0.4.apk",
-  "releaseNotes": "設定に前の版の項目を戻した（AI使用量・控え・表示・マスタの直し）・口座とカードのロゴ・締め済みの印・買った理由の記録・画面の細かな直し",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.4/myfinance-v2.0.4.apk"
+  "version": "2.0.5",
+  "buildNumber": "2000005",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.5/myfinance-v2.0.5.apk",
+  "releaseNotes": "明細を前の版の形に（表・支払方法の絞り込み・上の集計・固定費の見込み・ページ内検索）・設定画面を前の形に",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.5/myfinance-v2.0.5.apk"
 }
