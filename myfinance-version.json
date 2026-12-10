@@ -1,7 +1,7 @@
 {
-  "version": "2.0.2",
-  "buildNumber": "2000002",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.2/myfinance-v2.0.2.apk",
-  "releaseNotes": "ホームの見た目を直した（白いカード・幅をそろえた・線のアイコン・入力とレシートのボタンを1つに）。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.2/myfinance-v2.0.2.apk"
+    "version":  "2.0.3",
+    "buildNumber":  "2000003",
+    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.3/myfinance-v2.0.3.apk",
+    "releaseNotes":  "見た目を前の版（Flutter 版）に寄せた・事業と個人の切り替えで読み直さない・取引の詳細にタクシーの乗車区間を出す",
+    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.3/myfinance-v2.0.3.apk"
 }
