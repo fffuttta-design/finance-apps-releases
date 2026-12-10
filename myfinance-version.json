@@ -1,7 +1,7 @@
 {
-  "version": "2.0.1",
-  "buildNumber": "2000001",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.1/myfinance-v2.0.1.apk",
-  "releaseNotes": "見た目と動きは変えずに、進み具合の棒を共通部品に替えた。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.1/myfinance-v2.0.1.apk"
+  "version": "2.0.2",
+  "buildNumber": "2000002",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.2/myfinance-v2.0.2.apk",
+  "releaseNotes": "ホームの見た目を直した（白いカード・幅をそろえた・線のアイコン・入力とレシートのボタンを1つに）。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.2/myfinance-v2.0.2.apk"
 }
