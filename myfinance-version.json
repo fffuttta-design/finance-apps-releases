@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.31",
-    "buildNumber":  "2000031",
-    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.31/myfinance-v2.0.31.apk",
-    "releaseNotes":  "カレンダーの右の明細の枠を固定",
-    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.31/myfinance-v2.0.31.apk"
+    "version":  "2.0.32",
+    "buildNumber":  "2000032",
+    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.32/myfinance-v2.0.32.apk",
+    "releaseNotes":  "カレンダーは押して選ぶ形に戻す",
+    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.32/myfinance-v2.0.32.apk"
 }
