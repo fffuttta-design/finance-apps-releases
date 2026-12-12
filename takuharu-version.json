@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "buildNumber": "1001001",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.1.1/takuharu-finance-v1.1.1.apk",
-  "releaseNotes": "見た目と動きは変えずに、棒・曜日の見出し・開け閉めを共通部品に替えた。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.1.1/takuharu-finance-v1.1.1.apk"
+  "version": "1.2.0",
+  "buildNumber": "1002000",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.0/takuharu-finance-v1.2.0.apk",
+  "releaseNotes": "見た目と動きを Flutter 版の頃の形に寄せた（色・丸ゴシック・アイコン・全部の画面・チャット）。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.0/takuharu-finance-v1.2.0.apk"
 }
