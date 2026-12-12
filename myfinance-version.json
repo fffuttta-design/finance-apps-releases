@@ -1,7 +1,7 @@
 {
-  "version": "2.0.28",
-  "buildNumber": "2000028",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.28/myfinance-v2.0.28.apk",
-  "releaseNotes": "",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.28/myfinance-v2.0.28.apk"
+    "version":  "2.0.29",
+    "buildNumber":  "2000029",
+    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.29/myfinance-v2.0.29.apk",
+    "releaseNotes":  "支出の明細の表の行に支払先のロゴ",
+    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.29/myfinance-v2.0.29.apk"
 }
