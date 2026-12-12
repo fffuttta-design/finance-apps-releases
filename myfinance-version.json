@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.33",
-    "buildNumber":  "2000033",
-    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.33/myfinance-v2.0.33.apk",
-    "releaseNotes":  "よく使う支払先21件にロゴ",
-    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.33/myfinance-v2.0.33.apk"
+    "version":  "2.0.34",
+    "buildNumber":  "2000034",
+    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.34/myfinance-v2.0.34.apk",
+    "releaseNotes":  "固定費の入力待ちをやめた・場所→支払先（必須）",
+    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.34/myfinance-v2.0.34.apk"
 }
