@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.35",
-    "buildNumber":  "2000035",
-    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.35/myfinance-v2.0.35.apk",
-    "releaseNotes":  "Android 14 以前で下の余白が2回入っていたのを直した",
-    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.35/myfinance-v2.0.35.apk"
+    "version":  "2.0.36",
+    "buildNumber":  "2000036",
+    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.36/myfinance-v2.0.36.apk",
+    "releaseNotes":  "ウォレットの行を右クリック（長押し）でIDをコピー",
+    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.36/myfinance-v2.0.36.apk"
 }
