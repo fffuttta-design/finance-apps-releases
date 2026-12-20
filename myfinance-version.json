@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.36",
-    "buildNumber":  "2000036",
-    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.36/myfinance-v2.0.36.apk",
-    "releaseNotes":  "ウォレットの行を右クリック（長押し）でIDをコピー",
-    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.36/myfinance-v2.0.36.apk"
+  "version": "2.0.37",
+  "buildNumber": "2000037",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.37/myfinance-v2.0.37.apk",
+  "releaseNotes": "レシートの読み取りで、Gemini のキーが無効なときにキーの入れ直しの画面が出るようにしました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.37/myfinance-v2.0.37.apk"
 }
