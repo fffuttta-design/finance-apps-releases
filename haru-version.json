@@ -1,7 +1,7 @@
 {
-  "version": "2.1.1",
-  "buildNumber": "2001001",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.1/haru-finance-v2.1.1.apk",
-  "releaseNotes": "見た目と動きは変えずに、棒と曜日の見出しを共通部品に替えた。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.1/haru-finance-v2.1.1.apk"
+  "version": "2.1.2",
+  "buildNumber": "2001002",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.2/haru-finance-v2.1.2.apk",
+  "releaseNotes": "レシートの読み取りで、Gemini のキーが無効なときにキーの入れ直しの画面が出るようにしました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.2/haru-finance-v2.1.2.apk"
 }
