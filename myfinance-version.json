@@ -1,7 +1,7 @@
 {
-  "version": "2.0.37",
-  "buildNumber": "2000037",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.37/myfinance-v2.0.37.apk",
-  "releaseNotes": "レシートの読み取りで、Gemini のキーが無効なときにキーの入れ直しの画面が出るようにしました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.37/myfinance-v2.0.37.apk"
+  "version": "2.0.38",
+  "buildNumber": "2000038",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.38/myfinance-v2.0.38.apk",
+  "releaseNotes": "レシートの読み取りでカメラが開かず、写真選びの画面になっていたのを直しました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.38/myfinance-v2.0.38.apk"
 }
