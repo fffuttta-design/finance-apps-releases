@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "buildNumber": "1002002",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.2/takuharu-finance-v1.2.2.apk",
-  "releaseNotes": "レシートの読み取りで、Gemini のキーが無効なときにキーの入れ直しの画面が出るようにしました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.2/takuharu-finance-v1.2.2.apk"
+  "version": "1.2.3",
+  "buildNumber": "1002003",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.3/takuharu-finance-v1.2.3.apk",
+  "releaseNotes": "「レシートで記録」でカメラが開かず、写真選びの画面になっていたのを直しました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.3/takuharu-finance-v1.2.3.apk"
 }
