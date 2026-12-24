@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "buildNumber": "1002003",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.3/takuharu-finance-v1.2.3.apk",
-  "releaseNotes": "「レシートで記録」でカメラが開かず、写真選びの画面になっていたのを直しました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.3/takuharu-finance-v1.2.3.apk"
+  "version": "1.2.4",
+  "buildNumber": "1002004",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.4/takuharu-finance-v1.2.4.apk",
+  "releaseNotes": "保存を押し直しても二重に記録されないようにし、直すときは変えた欄だけを書くようにしました。固定費の支払日が29〜31日のときの日付も直しました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.4/takuharu-finance-v1.2.4.apk"
 }
