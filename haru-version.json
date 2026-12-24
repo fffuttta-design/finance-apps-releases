@@ -1,7 +1,7 @@
 {
-  "version": "2.1.3",
-  "buildNumber": "2001003",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.3/haru-finance-v2.1.3.apk",
-  "releaseNotes": "レシートの読み取りでカメラが開かず、写真選びの画面になっていたのを直しました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.3/haru-finance-v2.1.3.apk"
+  "version": "2.1.4",
+  "buildNumber": "2001004",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.4/haru-finance-v2.1.4.apk",
+  "releaseNotes": "保存を押し直しても二重に記録されないようにし、直すときは変えた欄だけを書くようにしました。固定費の支払日が29〜31日のときの日付も直しました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.4/haru-finance-v2.1.4.apk"
 }
