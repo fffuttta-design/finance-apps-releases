@@ -1,7 +1,7 @@
 {
-  "version": "2.0.39",
-  "buildNumber": "2000039",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.39/myfinance-v2.0.39.apk",
-  "releaseNotes": "保存を押し直しても二重に記録されないようにし、直すときは変えた欄だけを書くようにしました。損益の年計の税の概算とJCBの未入力の数え方も直しました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.39/myfinance-v2.0.39.apk"
+  "version": "2.0.40",
+  "buildNumber": "2000040",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.40/myfinance-v2.0.40.apk",
+  "releaseNotes": "圏外のときに帯で知らせるようにし、更新の確認に失敗したときに「最新です」と出ないようにしました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.40/myfinance-v2.0.40.apk"
 }
