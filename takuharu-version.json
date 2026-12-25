@@ -1,7 +1,7 @@
 {
-  "version": "1.2.4",
-  "buildNumber": "1002004",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.4/takuharu-finance-v1.2.4.apk",
-  "releaseNotes": "保存を押し直しても二重に記録されないようにし、直すときは変えた欄だけを書くようにしました。固定費の支払日が29〜31日のときの日付も直しました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.4/takuharu-finance-v1.2.4.apk"
+  "version": "1.2.5",
+  "buildNumber": "1002005",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.5/takuharu-finance-v1.2.5.apk",
+  "releaseNotes": "圏外のときに帯で知らせるようにし、更新の確認と画像の共有に失敗したときも知らせるようにしました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.5/takuharu-finance-v1.2.5.apk"
 }
