@@ -1,7 +1,7 @@
 {
-  "version": "2.0.40",
-  "buildNumber": "2000040",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.40/myfinance-v2.0.40.apk",
-  "releaseNotes": "圏外のときに帯で知らせるようにし、更新の確認に失敗したときに「最新です」と出ないようにしました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.40/myfinance-v2.0.40.apk"
+  "version": "2.0.41",
+  "buildNumber": "2000041",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.41/myfinance-v2.0.41.apk",
+  "releaseNotes": "スマホに通知が届くように戻しました。JCB の支払いの知らせに、通知の中のボタンで答えられます。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.41/myfinance-v2.0.41.apk"
 }
