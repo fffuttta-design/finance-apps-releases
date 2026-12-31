@@ -1,7 +1,7 @@
 {
-  "version": "2.1.6",
-  "buildNumber": "2001006",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.6/haru-finance-v2.1.6.apk",
-  "releaseNotes": "レシートや写真の置き場を、Google ドライブから自分たちのサーバーに替えました。これまでの画像もそのまま見られます。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.6/haru-finance-v2.1.6.apk"
+  "version": "2.1.7",
+  "buildNumber": "2001007",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.7/haru-finance-v2.1.7.apk",
+  "releaseNotes": "2.1.6 で本物のデータが表示されず、見本のデータになっていたのを直しました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.7/haru-finance-v2.1.7.apk"
 }
