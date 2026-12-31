@@ -1,7 +1,7 @@
 {
-  "version": "1.2.9",
-  "buildNumber": "1002009",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.9/takuharu-finance-v1.2.9.apk",
-  "releaseNotes": "ホームに、共用のお金のカレンダーを足しました。日ごとの支出と入金が見え、日を押すと明細が出ます。楽天などのお店のアイコンも増やしました。設定の「試験中」で、商品画像の出し方をAとBから選べます。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.9/takuharu-finance-v1.2.9.apk"
+  "version": "1.2.10",
+  "buildNumber": "1002010",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.10/takuharu-finance-v1.2.10.apk",
+  "releaseNotes": "レシートや写真の置き場を、Google ドライブから自分たちのサーバーに替えました。これまでの画像もそのまま見られます。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.10/takuharu-finance-v1.2.10.apk"
 }
