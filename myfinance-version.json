@@ -1,7 +1,7 @@
 {
-  "version": "2.0.48",
-  "buildNumber": "2000048",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.48/myfinance-v2.0.48.apk",
-  "releaseNotes": "レシートや写真の置き場を、Google ドライブから自分たちのサーバーに替えました。これまでの画像もそのまま見られます。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.48/myfinance-v2.0.48.apk"
+  "version": "2.0.49",
+  "buildNumber": "2000049",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.49/myfinance-v2.0.49.apk",
+  "releaseNotes": "2.0.48 で本物のデータが表示されず、見本のデータになっていたのを直しました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.49/myfinance-v2.0.49.apk"
 }
