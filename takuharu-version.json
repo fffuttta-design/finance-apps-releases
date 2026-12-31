@@ -1,7 +1,7 @@
 {
-  "version": "1.2.7",
-  "buildNumber": "1002007",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.7/takuharu-finance-v1.2.7.apk",
-  "releaseNotes": "スマホでレシートの画像が開けないことがあるのを直し、読み取りに失敗したレシートも画像が残るようにしました。「新しい相手の記録」の見せ方も整えました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.7/takuharu-finance-v1.2.7.apk"
+  "version": "1.2.8",
+  "buildNumber": "1002008",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.8/takuharu-finance-v1.2.8.apk",
+  "releaseNotes": "レシートを撮る画面を前の形に戻しました。アプリの中でカメラが開き、隅の小窓に最新の写真が出ます。小窓を押すとギャラリーが開きます。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.8/takuharu-finance-v1.2.8.apk"
 }
