@@ -1,7 +1,7 @@
 {
-  "version": "2.0.43",
-  "buildNumber": "2000043",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.43/myfinance-v2.0.43.apk",
-  "releaseNotes": "「ポイント利用」の説明を直しました。一部だけポイントを使った買い物も、ここに入ります。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.43/myfinance-v2.0.43.apk"
+  "version": "2.0.44",
+  "buildNumber": "2000044",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.44/myfinance-v2.0.44.apk",
+  "releaseNotes": "スマホでレシートの画像が開けないことがあるのを直し、起動の画面をロゴの動きにしました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.44/myfinance-v2.0.44.apk"
 }
