@@ -1,7 +1,7 @@
 {
-  "version": "2.0.46",
-  "buildNumber": "2000046",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.46/myfinance-v2.0.46.apk",
-  "releaseNotes": "レシートを撮る画面を前の形に戻しました。アプリの中でカメラが開き、隅の小窓に最新の写真が出ます。小窓を押すとギャラリーが開きます。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.46/myfinance-v2.0.46.apk"
+  "version": "2.0.47",
+  "buildNumber": "2000047",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.47/myfinance-v2.0.47.apk",
+  "releaseNotes": "設定の画面を作り直しました。左の目次から選ぶと右に開き、マスタも同じ画面で直せます。アプリのアイコンも新しくなりました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.47/myfinance-v2.0.47.apk"
 }
