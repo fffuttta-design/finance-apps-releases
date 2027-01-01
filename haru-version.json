@@ -1,7 +1,7 @@
 {
-  "version": "2.1.7",
-  "buildNumber": "2001007",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.7/haru-finance-v2.1.7.apk",
-  "releaseNotes": "2.1.6 で本物のデータが表示されず、見本のデータになっていたのを直しました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.7/haru-finance-v2.1.7.apk"
+  "version": "2.1.8",
+  "buildNumber": "2001008",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.8/haru-finance-v2.1.8.apk",
+  "releaseNotes": "離れている間に、聞かずに新しい版へ替わります。入力の途中や保存の途中は、終わるまで待つようにしました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.8/haru-finance-v2.1.8.apk"
 }
