@@ -1,7 +1,7 @@
 {
-  "version": "2.0.50",
-  "buildNumber": "2000050",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.50/myfinance-v2.0.50.apk",
-  "releaseNotes": "離れている間に、聞かずに新しい版へ替わります。入力の途中や保存の途中は、終わるまで待つようにしました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.50/myfinance-v2.0.50.apk"
+  "version": "2.0.51",
+  "buildNumber": "2000051",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.51/myfinance-v2.0.51.apk",
+  "releaseNotes": "レシートの読み取りが、キーを入れなくてもそのまま使えるようになりました。設定の「Gemini のキー」の欄も無くしました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.51/myfinance-v2.0.51.apk"
 }
