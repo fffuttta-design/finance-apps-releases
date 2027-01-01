@@ -1,7 +1,7 @@
 {
-  "version": "2.0.49",
-  "buildNumber": "2000049",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.49/myfinance-v2.0.49.apk",
-  "releaseNotes": "2.0.48 で本物のデータが表示されず、見本のデータになっていたのを直しました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.49/myfinance-v2.0.49.apk"
+  "version": "2.0.50",
+  "buildNumber": "2000050",
+  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.50/myfinance-v2.0.50.apk",
+  "releaseNotes": "離れている間に、聞かずに新しい版へ替わります。入力の途中や保存の途中は、終わるまで待つようにしました。",
+  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/myfinance-v2.0.50/myfinance-v2.0.50.apk"
 }
