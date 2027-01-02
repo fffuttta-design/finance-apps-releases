@@ -1,7 +1,7 @@
 {
-  "version": "2.1.9",
-  "buildNumber": "2001009",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.9/haru-finance-v2.1.9.apk",
-  "releaseNotes": "レシートの読み取りが、キーを入れなくてもそのまま使えるようになりました。設定の「Gemini のキー」の欄も無くしました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.9/haru-finance-v2.1.9.apk"
+    "version":  "2.1.10",
+    "buildNumber":  "2001010",
+    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.10/haru-finance-v2.1.10.apk",
+    "releaseNotes":  "中の仕組みを整えました（画面は変わりません）。",
+    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/haru-v2.1.10/haru-finance-v2.1.10.apk"
 }
