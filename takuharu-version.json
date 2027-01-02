@@ -1,7 +1,7 @@
 {
-  "version": "1.2.12",
-  "buildNumber": "1002012",
-  "downloadUrl": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.12/takuharu-finance-v1.2.12.apk",
-  "releaseNotes": "レシートの読み取りが、キーを入れなくてもそのまま使えるようになりました。設定の「Gemini のキー」の欄も無くしました。",
-  "url": "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.12/takuharu-finance-v1.2.12.apk"
+    "version":  "1.2.14",
+    "buildNumber":  "1002014",
+    "downloadUrl":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.14/takuharu-finance-v1.2.14.apk",
+    "releaseNotes":  "画面だけの直しが、アプリを入れ直さずに届くようになりました。",
+    "url":  "https://github.com/fffuttta-design/finance-apps-releases/releases/download/takuharu-v1.2.14/takuharu-finance-v1.2.14.apk"
 }
